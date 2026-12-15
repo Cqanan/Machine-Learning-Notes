@@ -10,6 +10,7 @@ This is my self-learning repository for Machine Learning, continuously updated s
 
 - Perceptron (`感知机.ipynb`)
 - Logistic Regression (`逻辑回归.ipynb`)
+- Linear SVM (`线性SVM(软间隔).ipynb`)
 - *More to come...*
 
 ---
@@ -17,6 +18,7 @@ This is my self-learning repository for Machine Learning, continuously updated s
 ## 🗓️ Update Log
 
 - **2026-06-17**: Initial commit – Perceptron & Logistic Regression notebooks added.
+- **2026-12-15**: Update README to Linear SVM Notebook.
 
 ---
 
