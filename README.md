@@ -19,7 +19,7 @@ This is my self-learning repository for Machine Learning, continuously updated s
 
 - **2026-06-17**: Initial commit – Perceptron & Logistic Regression notebooks added.
 - **2026-12-15**: Update README to Linear SVM Notebook.
-- 2026-12-15: Practice remote pull and push.
+- **2026-12-15**: Practice remote pull and push.
 
 ---
 
